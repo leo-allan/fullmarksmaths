@@ -35,7 +35,7 @@ blockquote{margin:0;padding-left:1.25rem;border-left:4px solid var(--amber);font
 .embed iframe{width:100%;height:680px;border:0}
 footer{padding:2rem 0;border-top:2px solid var(--navy);color:var(--mute);font-size:.95rem}
 footer a{color:var(--mute)}
-@media(max-width:760px){.hero .wrap,.cols{grid-template-columns:1fr}.mark{transform:none}nav a:not(.btn){display:none}}
+@media(max-width:760px){.hero .wrap,.cols{grid-template-columns:1fr}.mark{transform:none}header.top{flex-wrap:wrap;gap:.5rem}nav a{margin-left:.9rem}nav a.btn{margin-left:.9rem;padding:.4rem .8rem;font-size:.9rem}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 .hero .wrap>div{max-width:720px}
 details{border-bottom:1px solid var(--grid);padding:.9rem 0;max-width:720px}
