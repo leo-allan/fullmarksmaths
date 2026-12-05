@@ -42,3 +42,4 @@ details{border-bottom:1px solid var(--grid);padding:.9rem 0;max-width:720px}
 summary{cursor:pointer;font-weight:600;color:var(--navy)}
 details p{margin:.7rem 0 0}
 footer p{margin:.2rem 0;max-width:none}
+.logo{display:flex;align-items:center;gap:.6rem}.logo img{height:36px;width:auto}
