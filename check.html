@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Stylesheet check</title>
+<link rel="stylesheet" href="style.css?v=1"></head>
+<body style="font:16px/1.6 system-ui,sans-serif;padding:2rem;max-width:42rem">
+<h1 style="font-size:1.4rem">Stylesheet check</h1>
+<pre id="out" style="white-space:pre-wrap;background:#f2f4f8;padding:1rem;border-radius:8px">Checking...</pre>
+<p>You can delete <code>check.html</code> once everything works.</p>
+<script>
+(async function(){var o=document.getElementById('out'),t=[];
+var ok=getComputedStyle(document.documentElement).getPropertyValue('--css-loaded').trim()==='1';
+t.push('Styles applied to this page: '+(ok?'YES':'NO'));
+try{var r=await fetch('style.css?v=1',{cache:'no-store'});t.push('style.css status: '+r.status);t.push('content-type: '+r.headers.get('content-type'));var x=await r.text();t.push('first line: '+x.split('\n')[0].slice(0,60));t.push('size: '+x.length+' characters')}catch(e){t.push('Could not fetch style.css: '+e)}
+t.push('this page: '+location.href);o.textContent=t.join('\n')})();
+</script></body></html>
