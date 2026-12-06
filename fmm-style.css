@@ -1,4 +1,3 @@
-/* Full Marks Maths NAVY design - fmm-style.css v3 */
 :root{--css-loaded:1;--navy:#1e2b4c;--blue:#537aa8;--ink:#2d3650;--paper:#fff;--tint:#eef3fa;--line:#d4deec;--mute:#586580;--cta:#1e2b4c;--cta-ink:#fff;--cta-hover:#537aa8;--hf:"Nunito",system-ui,sans-serif;--bf:"Nunito Sans",system-ui,sans-serif;--r:12px;--hero:#f6f8fb}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
