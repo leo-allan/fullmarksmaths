@@ -1,6 +1,3 @@
-/* ===== HERO SCALE =====
-   Change --logo-h to resize the whole hero (logo, headline, text, button, spacing, watermark).
-   The headline is sized so its letters match the height of the word FULL in the logo. */
 .hero{--logo-h:190px}
 .hero header.top{align-items:flex-start}
 .hero .logo img{height:var(--logo-h);width:auto}
